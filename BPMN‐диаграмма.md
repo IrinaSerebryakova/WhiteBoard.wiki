@@ -1,1 +1,1 @@
-![BPMN‐диаграмма]("C:\Users\Honor16x\Desktop\whiteBoard.pdf")
+[whiteBoard.pdf](https://github.com/user-attachments/files/24938951/whiteBoard.pdf)
