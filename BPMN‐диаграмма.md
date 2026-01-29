@@ -1,1 +1,1 @@
-![]("C:\Users\Honor16x\Desktop\whiteBoard.pdf")
+![BPMN‐диаграмма]("C:\Users\Honor16x\Desktop\whiteBoard.pdf")
